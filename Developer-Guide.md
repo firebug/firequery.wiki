@@ -1,4 +1,4 @@
-## Hack on FireQuery
+## Hacking on FireQuery
 Read following instructions describing how to contribute to the project.
 
 1. Install JPM: `npm install jpm -g` (read more about [installing jpm](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm#Installation))
