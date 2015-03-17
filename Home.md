@@ -2,7 +2,7 @@ FireQuery
 =========
 
 Firefox plugin for jQuery development. Built on top of native
-developer tools in Firefox. [Firebug 3] isn't required, but the
+developer tools in Firefox. [Firebug 3](https://github.com/firebug/firebug.next) isn't required, but the
 screen-shot below shows how native developer tools look like
 when Firebug theme is activated.
 
