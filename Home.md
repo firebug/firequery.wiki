@@ -25,7 +25,8 @@ FireQuery is free and open source software distributed under the
 
 Hacking on FireQuery
 --------------------
-See FireQuery [Developer Guide](https://github.com/firebug/firequery/wiki/Developer-Guide)
+* See FireQuery [Developer Guide](https://github.com/firebug/firequery/wiki/Developer-Guide)
+* Report an [issue](https://github.com/firebug/firequery/issues)
 
 Further Resources
 -----------------
