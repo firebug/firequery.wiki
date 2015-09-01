@@ -10,6 +10,10 @@ when Firebug theme is activated.
 
 ![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/inspector.png)
 
+![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/inspector-dark.png)
+
+![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/inspector-light.png)
+
 Try it for yourself:
 
 1. Install [FireQuery](https://github.com/firebug/firequery/releases) (currently beta)
