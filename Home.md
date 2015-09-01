@@ -12,9 +12,9 @@ Try it for yourself:
 
 You can also use this online [test page](http://softwareishard.com/temp/firequery/test1/index.html)
 
-Elements with [jQuery data](http://api.jquery.com/data/) associated display a little envelop in the Console panel. You can inspect the data by clicking on the envelop.
+Elements with [jQuery data](http://api.jquery.com/data/) associated display a little envelop &#9993; in the Console panel. You can inspect the data by clicking on the envelop.
 
-The Inspector panel also displays the envelop icon for elements with jQueryData. Clicking the icon opens a popup with details. See screenshots below.
+The Inspector panel also displays the envelop icon &#9993; for elements with jQueryData. Clicking the icon opens a popup with details. See screenshots below.
 
 ![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/console.png)
 
