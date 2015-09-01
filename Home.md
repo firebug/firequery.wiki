@@ -10,15 +10,15 @@ Try it for yourself:
 3. Execute `$('span')` on Console panel Command line.
 4. Check out the `jQuery` object logged in the Console panel.
 
-You can also use this online [test page](http://softwareishard.com/temp/firequery/test1/index.html)
+You can also use this online [test page](http://softwareishard.com/temp/firequery/test1/index.html).
 
 Elements with [jQuery data](http://api.jquery.com/data/) associated display a little envelop &#9993; in the Console panel. You can inspect the data by clicking on the envelop.
 
-The Inspector panel also displays the envelop icon &#9993; for elements with jQueryData. Clicking the icon opens a popup with details. See screenshots below.
-
 ![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/console.png)
 
-![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/inspector.png)
+The Inspector panel also displays the envelop icon &#9993; for elements with jQueryData. Clicking the icon opens a popup with details. See screenshots showing Firebug, Dark and Light themes below.
+
+![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/inspector-firebug.png)
 
 ![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/inspector-dark.png)
 
