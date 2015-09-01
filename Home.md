@@ -1,10 +1,20 @@
 FireQuery
 =========
 
-Firefox plugin for jQuery development. Built on top of native
-developer tools in Firefox. [Firebug 3](https://github.com/firebug/firebug.next) isn't required, but the
-screen-shot below shows how native developer tools look like
-when Firebug theme is activated.
+Firefox plugin for jQuery development. This add-on is built on top of native developer tools in Firefox. [Firebug 3](https://github.com/firebug/firebug.next) isn't required, but some of the screen-shots below show how native developer tools look like when Firebug theme is activated.
+
+Try it for yourself:
+
+1. Install [FireQuery](https://github.com/firebug/firequery/releases)
+2. Load `http://getfirebug.com/`
+3. Execute `$('span')` on Console panel Command line.
+4. Check out the `jQuery` object logged in the Console panel.
+
+You can also use this online [test page](http://softwareishard.com/temp/firequery/test1/index.html)
+
+Elements with [jQuery data](http://api.jquery.com/data/) associated display a little envelop in the Console panel. You can inspect the data by clicking on the envelop.
+
+The Inspector panel also displays the envelop icon for elements with jQueryData. Clicking the icon opens a popup with details. See screenshots below.
 
 ![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/console.png)
 
@@ -13,15 +23,6 @@ when Firebug theme is activated.
 ![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/inspector-dark.png)
 
 ![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/inspector-light.png)
-
-Try it for yourself:
-
-1. Install [FireQuery](https://github.com/firebug/firequery/releases) (currently beta)
-2. Load `http://getfirebug.com/`
-3. Execute `$('span')` on Console panel Command line.
-4. Check out the `jQuery` object logged in the Console panel.
-
-Note that elements with [jQuery data](http://api.jquery.com/data/) associated display a little envelop in the Console panel. You can inspect the data by clicking on the envelop. The Inspector panel displays direct preview of the data.
 
 License
 -------
