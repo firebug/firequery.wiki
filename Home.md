@@ -10,7 +10,7 @@ Try it for yourself:
 3. Execute `$('span')` on Console panel Command line.
 4. Check out the `jQuery` object logged in the Console panel.
 
-You can also use this online [test page](http://softwareishard.com/temp/firequery/test1/index.html).
+You can also use this online [test page](http://softwareishard.com/firequery/test1/).
 
 Elements with [jQuery data](http://api.jquery.com/data/) associated display a little envelop &#9993; in the Console panel. You can inspect the data by clicking on the envelop.
 
