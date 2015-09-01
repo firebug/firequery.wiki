@@ -12,7 +12,7 @@ Try it for yourself:
 
 You can also use this online [test page](http://softwareishard.com/firequery/test1/).
 
-Elements with [jQuery data](http://api.jquery.com/data/) associated display a little envelop &#9993; in the Console panel. You can inspect the data by clicking on the envelop.
+Elements with [jQuery data](http://api.jquery.com/data/) associated display a little envelop &#9993; in the Console panel. You can inspect the data by clicking on the envelop. Notice also the `jQuerify` button in the Console panel toolbar. This button can be used to load jQuery into any page.
 
 ![](https://raw.githubusercontent.com/firebug/firequery/master/docs/images/console.png)
 
